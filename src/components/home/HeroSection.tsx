@@ -120,7 +120,7 @@ export function HeroSection() {
                     <path d="M12 2L3 7v7c0 5.1 3.84 9.87 9 11 5.16-1.13 9-5.9 9-11V7L12 2z" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 }
-                label="Association officielle ENSPY"
+                label="Association E-PORIKK"
               />
               <TrustBadge
                 icon={
