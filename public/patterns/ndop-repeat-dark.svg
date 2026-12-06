@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#0f2347"/>
+  <!-- Maille ndop : losanges concentriques, croix, points aux nSuds -->
+  <g fill="none" stroke="#f0e6d4" stroke-width="0.85" stroke-linecap="square">
+    <path d="M50 4 96 50 50 96 4 50Z"/>
+    <path d="M50 16 84 50 50 84 16 50Z"/>
+    <path d="M50 28 72 50 50 72 28 50Z"/>
+    <path d="M50 36 64 50 50 64 36 50Z"/>
+    <path d="M50 38v24M38 50h24"/>
+    <path d="M4 50h12M50 4v12M96 50H84M50 96V84"/>
+    <path d="M0 0l8 8M100 0l-8 8M0 100l8-8M100 100l-8-8" stroke-width="0.6" opacity="0.55"/>
+  </g>
+  <g fill="#f0e6d4">
+    <circle cx="50" cy="4" r="2.2"/>
+    <circle cx="96" cy="50" r="2.2"/>
+    <circle cx="50" cy="96" r="2.2"/>
+    <circle cx="4" cy="50" r="2.2"/>
+    <circle cx="50" cy="50" r="2.8"/>
+    <rect x="47" y="47" width="6" height="6" transform="rotate(45 50 50)" opacity="0.9"/>
+  </g>
+  <g fill="none" stroke="#d9cdb8" stroke-width="0.5" opacity="0.7">
+    <path d="M25 25l6 6-6 6-6-6zM75 25l6 6-6 6-6-6zM25 75l6 6-6 6-6-6zM75 75l6 6-6 6-6-6z"/>
+  </g>
+</svg>

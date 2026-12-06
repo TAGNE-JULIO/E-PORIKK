@@ -1,0 +1,108 @@
+.about-timeline {
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.about-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.4rem;
+  top: 0.35rem;
+  bottom: 0.35rem;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    var(--gi) 0%,
+    color-mix(in oklab, var(--gi-deep) 40%, transparent) 100%
+  );
+}
+
+.about-timeline-item {
+  position: relative;
+  padding-bottom: 1.75rem;
+}
+
+.about-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.about-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.35rem;
+  top: 0.45rem;
+  height: 0.65rem;
+  width: 0.65rem;
+  border-radius: 999px;
+  background: var(--gi);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--gi) 25%, var(--paper-2));
+}
+
+.about-impact-card {
+  border: 1px solid color-mix(in oklab, var(--gi-deep) 18%, transparent);
+  background: linear-gradient(
+    145deg,
+    var(--paper-2) 0%,
+    color-mix(in oklab, var(--kraft) 35%, var(--paper-2)) 100%
+  );
+  box-shadow: 0 20px 50px -36px color-mix(in oklab, var(--ink) 50%, transparent);
+}
+
+.about-achievement-year {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  color: var(--orange);
+}
+
+.about-value-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-value-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--gi) 0%, var(--orange) 100%);
+}
+
+.about-value-icon {
+  display: flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--gi) 18%, var(--paper-2));
+  color: var(--gi-deep);
+}
+
+.dark .about-value-icon,
+[data-theme="dark"] .about-value-icon {
+  color: var(--gi);
+}
+
+.about-hero-anchors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.75rem;
+}
+
+.about-hero-anchor {
+  border: 1px solid color-mix(in oklab, var(--marker) 45%, transparent);
+  background: color-mix(in oklab, var(--ndop-indigo-deep) 65%, transparent);
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fcfefb;
+  transition: background 0.15s ease;
+}
+
+.about-hero-anchor:hover {
+  background: color-mix(in oklab, var(--gi-deep) 70%, transparent);
+}

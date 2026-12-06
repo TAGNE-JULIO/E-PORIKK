@@ -1,0 +1,60 @@
+# Blueprint Render — E-PORIKK (Frontend Next.js + API AdonisJS + PostgreSQL)
+# Déploiement en 1 clic sur Render : Dashboard -> New + -> Blueprint
+
+databases:
+  - name: club-eporikk-db
+    databaseName: club_eporikk
+    user: eporikk
+    plan: free
+    region: frankfurt
+
+services:
+  # ─── 1. API Backend AdonisJS ───
+  - type: web
+    name: club-eporikk-api
+    runtime: node
+    region: frankfurt
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: DB_CONNECTION
+        value: pg
+      - key: APP_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: club-eporikk-db
+          property: connectionString
+
+  # ─── 2. Site Web Next.js ───
+  - type: web
+    name: club-eporikk-web
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: club-eporikk-db
+          property: connectionString
+      - key: BACKEND_HOST
+        fromService:
+          type: web
+          name: club-eporikk-api
+          property: host
+      - key: ADMIN_EMAIL
+        value: admin@eporikk.org
+      - key: ADMIN_SESSION_SECRET
+        generateValue: true

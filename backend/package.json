@@ -1,0 +1,33 @@
+{
+  "name": "club-eporikk-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ace serve --watch",
+    "build": "node ace build --production",
+    "start": "node build/server.js",
+    "start:prod": "node build/ace migration:run --force && node build/ace db:seed && node build/server.js",
+    "migration:run": "node ace migration:run --force",
+    "migration:run:prod": "node build/ace migration:run --force"
+  },
+  "dependencies": {
+    "@adonisjs/core": "^5.9.0",
+    "@adonisjs/lucid": "^18.4.2",
+    "@adonisjs/repl": "^3.1.8",
+    "luxon": "^3.4.4",
+    "mysql2": "^3.9.0",
+    "pg": "^8.23.1",
+    "proxy-addr": "^2.0.7",
+    "reflect-metadata": "^0.2.1",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "@adonisjs/assembler": "^5.9.6",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.11.0",
+    "@types/proxy-addr": "^2.0.3",
+    "@types/source-map-support": "^0.5.10",
+    "typescript": "^4.9.5"
+  }
+}
