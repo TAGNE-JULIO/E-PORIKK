@@ -64,18 +64,18 @@ export const fr = {
     teamNote2: "une cellule par passion",
     teamNote3: "et toi, bientôt ?",
     team: [
-      { label: "Président", image: "/portraits/portrait-03.jpg" },
-      { label: "Secrétaire générale", image: "/portraits/portrait-02.jpg" },
-      { label: "Trésorier", image: "/portraits/portrait-04.jpg" },
-      { label: "Chef cellule formation", image: "/portraits/portrait-05.jpg" },
-      { label: "Chef cellule projet", image: "/portraits/portrait-07.jpg" },
-      { label: "Chef cellule communication", image: "/portraits/portrait-06.jpg" },
-      { label: "Chef relations extérieures", image: "/portraits/portrait-08.jpg" },
-      { label: "Chef cellule logistique", image: "/portraits/portrait-09.jpg" },
-      { label: "Directrice Hello World", image: "/portraits/portrait-11.jpg" },
-      { label: "Secrétaire général adjoint 1", image: "/portraits/portrait-10.jpg" },
-      { label: "Adjoint formation", image: "/portraits/portrait-12.jpg" },
-      { label: "Conseillère spéciale", image: "/portraits/portrait-01.jpg" },
+      { label: "Président" },
+      { label: "Secrétaire générale" },
+      { label: "Trésorier" },
+      { label: "Chef cellule formation" },
+      { label: "Chef cellule projet" },
+      { label: "Chef cellule communication" },
+      { label: "Chef relations extérieures" },
+      { label: "Chef cellule logistique" },
+
+      { label: "Secrétaire général adjoint 1" },
+      { label: "Adjoint formation" },
+      { label: "Conseillère spéciale" },
     ],
   },
   stats: [
@@ -183,7 +183,7 @@ export const fr = {
     eyebrow: "Gouvernance",
     title: "Le bureau exécutif",
     intro:
-      "Profils de démonstration : les noms et portraits sont fictifs et illustratifs.",
+      "Profils de démonstration : les noms sont fictifs et illustratifs.",
     whatsappCta: "Contacter sur WhatsApp",
     defaultWhatsApp: "237600000000",
     whatsappMessage: "Bonjour {name}, je souhaite échanger avec le bureau E-PORIKK au sujet de : ",
@@ -192,55 +192,55 @@ export const fr = {
         name: "Armand Nguema",
         role: "Président",
         bio: "Pilote la vision et la gouvernance de l'association.",
-        image: "/portraits/portrait-03.jpg",
+
       },
       {
         name: "Aline Fongang",
         role: "Secrétaire générale",
         bio: "Coordination des instances et rigueur organisationnelle.",
-        image: "/portraits/portrait-02.jpg",
+
       },
       {
         name: "Loïc Tchoumi",
         role: "Trésorier",
         bio: "Transparence financière et gestion des ressources.",
-        image: "/portraits/portrait-04.jpg",
+
       },
       {
         name: "Yannick Mballa",
         role: "Chef cellule formation",
         bio: "Parcours de montée en compétences et accompagnement des membres.",
-        image: "/portraits/portrait-05.jpg",
+
       },
       {
         name: "Kevin Nlend",
         role: "Chef cellule projet",
         bio: "Déploiement des projets phares et impact sur le terrain.",
-        image: "/portraits/portrait-07.jpg",
+
       },
       {
         name: "Mireille Kamga",
         role: "Chef cellule communication",
         bio: "Image, visibilité et mobilisation autour d'E-PORIKK.",
-        image: "/portraits/portrait-06.jpg",
+
       },
       {
         name: "Nadège Foko",
         role: "Chef relations extérieures",
         bio: "Partenariats institutionnels et lien avec la diaspora.",
-        image: "/portraits/portrait-08.jpg",
+
       },
       {
         name: "Estelle Kotto",
         role: "Chef cellule logistique",
         bio: "Organisation matérielle des événements et activités.",
-        image: "/portraits/portrait-09.jpg",
+
       },
       {
         name: "Cédric Mbarga",
         role: "Secrétaire général adjoint 1",
         bio: "Appui à la coordination et au suivi des décisions.",
-        image: "/portraits/portrait-10.jpg",
+
       },
       {
         name: "Aïcha Ekotto",
@@ -256,7 +256,7 @@ export const fr = {
         name: "Benoît Kamga",
         role: "Adjoint formation",
         bio: "Co-animation des parcours d'accompagnement des membres.",
-        image: "/portraits/portrait-12.jpg",
+
       },
       {
         name: "Inès Nanga",
@@ -273,17 +273,12 @@ export const fr = {
         role: "Adjointe relations extérieures",
         bio: "Relais partenariats et mobilisation externe.",
       },
-      {
-        name: "Katia Nanga",
-        role: "Directrice Hello World",
-        bio: "Projets éditoriaux et rayonnement médiatique.",
-        image: "/portraits/portrait-11.jpg",
-      },
+
       {
         name: "Sarah Tchinda",
         role: "Conseillère spéciale",
         bio: "Conseil stratégique et appui à la direction.",
-        image: "/portraits/portrait-01.jpg",
+
       },
     ],
   },
@@ -484,7 +479,7 @@ export const fr = {
     leadership: {
       sectionLabel: "Direction",
       title: "Top Management",
-      subtitle: "Profils fictifs et portraits d'illustration pour présenter les responsabilités de l'équipe.",
+      subtitle: "Profils fictifs pour présenter les responsabilités de l'équipe.",
       linkedinCta: "Profil LinkedIn",
       whatsappCta: "WhatsApp",
       members: [
@@ -493,7 +488,7 @@ export const fr = {
           name: "Armand Nguema",
           role: "Président",
           roleBadge: "PRÉS.",
-          image: "/portraits/portrait-03.jpg",
+
           bio: "Pilote la vision et la gouvernance d'E-PORIKK. Il garantit la cohérence entre nos ambitions pour le Koung-Khi et les actions concrètes du bureau exécutif.",
           credential: "Étudiant polytechnicien · Président E-PORIKK",
           linkedin: "",
@@ -503,7 +498,7 @@ export const fr = {
           name: "Aline Fongang",
           role: "Secrétaire générale",
           roleBadge: "S.G.",
-          image: "/portraits/portrait-02.jpg",
+
           bio: "Assure la coordination des instances, la fluidité des échanges internes et la rigueur documentaire qui soutient le fonctionnement de l'association.",
           credential: "Secrétaire générale · Gouvernance & coordination",
           linkedin: "",
@@ -513,7 +508,7 @@ export const fr = {
           name: "Loïc Tchoumi",
           role: "Trésorier",
           roleBadge: "TRÉS.",
-          image: "/portraits/portrait-04.jpg",
+
           bio: "Veille à la transparence financière et à l'optimisation des ressources au profit des bourses, des événements et des projets structurants.",
           credential: "Trésorier · Transparence & ressources",
           linkedin: "",
@@ -523,7 +518,7 @@ export const fr = {
           name: "Yannick Mballa",
           role: "Chef cellule formation",
           roleBadge: "FORM.",
-          image: "/portraits/portrait-05.jpg",
+
           bio: "Conçoit et déploie les parcours de montée en compétences pour accompagner étudiants et jeunes diplômés vers l'excellence.",
           credential: "Cellule formation · Parcours & montée en compétences",
           linkedin: "",
@@ -533,7 +528,7 @@ export const fr = {
           name: "Kevin Nlend",
           role: "Chef cellule projet",
           roleBadge: "PROJ.",
-          image: "/portraits/portrait-07.jpg",
+
           bio: "Transforme les idées collectives en initiatives à impact, en lien avec les besoins du Koung-Khi et les priorités de l'association.",
           credential: "Cellule projet · Impact & innovation",
           linkedin: "",
@@ -543,7 +538,7 @@ export const fr = {
           name: "Nadège Foko",
           role: "Chef relations extérieures",
           roleBadge: "R.EXT.",
-          image: "/portraits/portrait-08.jpg",
+
           bio: "Développe les partenariats institutionnels et mobilise les réseaux, y compris la diaspora, autour des objectifs d'E-PORIKK.",
           credential: "Relations extérieures · Partenariats & diaspora",
           linkedin: "",
@@ -737,7 +732,7 @@ export const en: Dictionary = {
         "Head of communications",
         "Head of external relations",
         "Head of logistics",
-        "Hello World Director",
+
         "Deputy General Secretary",
         "Deputy training",
         "Special advisor",

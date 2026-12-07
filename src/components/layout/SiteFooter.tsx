@@ -17,13 +17,6 @@ const partnerLogos = [
     width: 220,
     height: 70,
   },
-  {
-    name: "Hello World",
-    title: "Partenaire Technologique & Projets",
-    src: "/partners/logo-hello-world.png",
-    width: 180,
-    height: 60,
-  },
 ];
 
 /** Réseaux sociaux institutionnels */

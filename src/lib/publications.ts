@@ -96,7 +96,7 @@ export function validatePublication(value: unknown): PublicationInput | null {
 
   if (imageUrl) {
     if (imageUrl.startsWith("/")) {
-      if (imageUrl.startsWith("//") || !imageUrl.startsWith("/portraits/")) return null;
+      if (imageUrl.startsWith("//")) return null;
     } else {
       try {
         if (new URL(imageUrl).protocol !== "https:") return null;
