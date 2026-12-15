@@ -7,7 +7,6 @@ import { AboutStorySection } from "@/components/about/AboutStorySection";
 import { AboutValuesSection } from "@/components/about/AboutValuesSection";
 import { ExecutiveBoardSection } from "@/components/sections/ExecutiveBoardSection";
 import { JoinCtaSection } from "@/components/home/JoinCtaSection";
-import { TopManagementSection } from "@/components/sections/TopManagementSection";
 
 export default function AboutPage() {
   return (
@@ -17,7 +16,6 @@ export default function AboutPage() {
       <AboutAchievementsSection />
       <AboutMissionVisionPanels />
       <AboutValuesSection />
-      <TopManagementSection />
       <ExecutiveBoardSection />
       <JoinCtaSection />
     </div>

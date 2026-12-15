@@ -33,34 +33,34 @@ export default function EventsPage() {
         <div className="mx-auto w-[95%] text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-5 rounded-full text-xs font-semibold bg-gi/10 text-gi-deep dark:text-gi border border-gi/20">
             <span className="w-2 h-2 rounded-full bg-gi animate-pulse"></span>
-            Agenda Officiel E-PORIKK · Saison 2026-2027
+            Agenda Officiel E-PORIKK · Plan d'Action 2026–2027
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold text-ink font-serif tracking-tight max-w-4xl mx-auto leading-tight">
-            Événements, Conférences & Célébrations Culturelles
+            Plan d&apos;Action 2026/2027, Conférences &amp; Vie du Club
           </h1>
 
           <p className="mt-5 text-base sm:text-lg text-ink-soft max-w-2xl mx-auto leading-relaxed">
-            Participez aux moments forts de notre communauté polytechnicienne : hackathons, masterclasses carrières, galas traditionnels du Koung-Khi et séminaires de solidarité.
+            Suivez les 5 axes du programme 2026/2027 : Projet Excellence dans les lycées, Centre de prépa de Bayangam, tournois sportifs inter-associations, Conférence des jeunes entrepreneurs et banque de stages académiques.
           </p>
 
           {/* Impact Stats */}
           <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
             <div className="card-panel p-4 text-center">
-              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">12+</span>
-              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Événements annuels</span>
+              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">5</span>
+              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Axes d&apos;action</span>
             </div>
             <div className="card-panel p-4 text-center">
-              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">500+</span>
-              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Participants</span>
+              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">5</span>
+              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Groupements Koung-Khi</span>
             </div>
             <div className="card-panel p-4 text-center">
               <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">100%</span>
-              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Gratuit membres</span>
+              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Retours stages 2026</span>
             </div>
             <div className="card-panel p-4 text-center">
-              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">3</span>
-              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Pôles d'excellence</span>
+              <span className="block text-2xl sm:text-3xl font-extrabold text-gi-deep dark:text-gi">6</span>
+              <span className="text-xs text-ink-soft font-medium uppercase tracking-wider">Priorités du mandat</span>
             </div>
           </div>
         </div>
@@ -223,7 +223,7 @@ export default function EventsPage() {
         )}
 
         {/* ─── Call to Host an Event / Propose a workshop ─── */}
-        <div className="mt-16 card-panel bg-gradient-to-br from-paper-2 to-gi/5 border border-gi/20 p-8 sm:p-10 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-16 card-panel bg-paper-2 border border-gi/20 p-8 sm:p-10 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="max-w-xl">
             <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-gi-deep text-white mb-3 inline-block">
               Partenariats & Diaspora

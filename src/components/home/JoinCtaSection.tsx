@@ -8,33 +8,15 @@ import { useLocale } from "@/context/LocaleContext";
 /** Témoignage / social proof pill */
 function SocialProofBar() {
   return (
-    <div className="mb-8 flex flex-wrap items-center justify-center gap-4">
-      {/* Avatars empilés */}
-      <div className="flex items-center gap-3">
-        <div className="flex -space-x-2" suppressHydrationWarning>
-          {["N", "F", "T", "M", "K"].map((l) => (
-            <div
-              key={l}
-              className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-paper-2 bg-gradient-to-b from-gi to-gi-deep font-display text-xs font-bold text-white shadow-sm"
-            >
-              {l}
-            </div>
-          ))}
-        </div>
-        <p className="text-sm font-medium text-ink-soft">
-          <span className="font-bold text-ink">120+ membres</span> nous ont déjà rejoints
-        </p>
+    <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
+      <div className="inline-flex items-center gap-2 rounded-md border border-ink/10 bg-paper/70 px-3 py-2 text-xs font-semibold text-ink-soft dark:border-white/10 dark:bg-paper-3/70">
+        <span className="text-sm font-bold text-ink">120+</span>
+        membres actifs
       </div>
 
-      {/* Séparateur */}
-      <span className="hidden h-5 w-px bg-ink/15 dark:bg-white/15 sm:block" aria-hidden />
-
-      {/* Badge note */}
-      <div className="inline-flex items-center gap-1.5 rounded-full border border-gi/30 bg-gi/10 px-3 py-1 text-xs font-semibold text-gi-deep dark:text-gi">
-        <svg className="h-3.5 w-3.5 fill-gi-deep dark:fill-gi" viewBox="0 0 24 24">
-          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-        </svg>
-        Association de référence · ENSPY Yaoundé
+      <div className="inline-flex items-center gap-2 rounded-md border border-gi/25 bg-gi/8 px-3 py-2 text-xs font-semibold text-gi-deep dark:text-gi">
+        <span className="h-1.5 w-1.5 rounded-full bg-gi-deep dark:bg-gi" aria-hidden />
+        Communauté reconnue · ENSPY Yaoundé
       </div>
     </div>
   );
@@ -48,13 +30,10 @@ export function JoinCtaSection() {
       <SiteContainer wide className="relative py-14 md:py-20">
         <div className="readable-panel mx-auto w-full max-w-5xl rounded-2xl px-6 py-12 text-center md:px-14 md:py-16">
 
-          {/* Badge urgence */}
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-orange/30 bg-orange/10 px-4 py-1.5 text-xs font-bold text-orange-deep dark:text-orange">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-orange opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-orange" />
-            </span>
-            Inscriptions ouvertes · Année 2025–2026
+          {/* Statut des inscriptions */}
+          <div className="mb-6 inline-flex items-center gap-2 rounded-md border border-orange/30 bg-orange/10 px-4 py-2 text-xs font-bold uppercase tracking-wide text-orange-deep dark:text-orange">
+            <span className="h-1.5 w-1.5 rounded-full bg-orange-deep dark:bg-orange" aria-hidden />
+            Campagne d&apos;adhésion · Année académique 2026–2027
           </div>
 
           {/* Social proof */}
@@ -69,16 +48,15 @@ export function JoinCtaSection() {
           {/* Avantages clés */}
           <div className="mx-auto mt-8 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3">
             {[
-              { icon: "🎓", label: "Bourses d'excellence" },
-              { icon: "🤝", label: "Réseau professionnel" },
-              { icon: "🌍", label: "Projets de développement" },
-            ].map((item) => (
+              "Stages en entreprise",
+              "Prépa concours ENSPY",
+              "Réseau & entraide",
+            ].map((label) => (
               <div
-                key={item.label}
-                className="flex items-center gap-2 rounded-xl border border-ink/10 dark:border-white/10 bg-paper/60 dark:bg-paper-3/80 px-4 py-3 text-sm font-medium text-ink"
+                key={label}
+                className="flex items-center justify-center rounded-lg border border-ink/10 dark:border-white/10 bg-paper/60 dark:bg-paper-3/80 px-4 py-3 text-sm font-semibold text-ink"
               >
-                <span className="text-lg">{item.icon}</span>
-                {item.label}
+                {label}
               </div>
             ))}
           </div>
@@ -106,7 +84,7 @@ export function JoinCtaSection() {
 
           {/* Garantie */}
           <p className="mt-8 text-xs text-ink-soft">
-            🔒 Adhésion gratuite · Données personnelles protégées · Résiliation libre à tout moment
+            Adhésion gratuite · Informations personnelles protégées · Résiliation possible à tout moment
           </p>
         </div>
       </SiteContainer>

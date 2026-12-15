@@ -38,7 +38,7 @@ export function FlagshipProjectsSection({ compact = false }: { compact?: boolean
       tags: item.tags,
     })),
   ];
-  const visibleItems = compact ? items.slice(0, 3) : items;
+  const visibleItems = compact ? items.slice(0, 4) : items;
 
   return (
     <section id="projets-phares" className="section-y bg-paper-2" aria-labelledby="flagship-projects-title">

@@ -111,13 +111,13 @@ export function HomeEventsSection() {
                 className="group card-panel relative flex flex-col justify-between overflow-hidden p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
               >
                 {/* Barre colorée en haut selon catégorie */}
-                <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-gi via-gi-deep to-transparent opacity-60 transition-opacity group-hover:opacity-100" />
+                <div className="absolute inset-x-0 top-0 h-0.5 bg-gi opacity-60 transition-opacity group-hover:opacity-100" />
 
                 <div>
                   {/* Date + Titre */}
                   <div className="flex items-start gap-4 mb-4">
                     {/* Calendrier visuel */}
-                    <div className="shrink-0 w-14 h-16 rounded-xl bg-gradient-to-b from-gi-deep to-gi text-white flex flex-col items-center justify-center text-center shadow-md">
+                    <div className="shrink-0 w-14 h-16 rounded-xl bg-gi-deep text-white flex flex-col items-center justify-center text-center shadow-md">
                       <span className="text-[9px] font-bold tracking-widest opacity-85">{month}</span>
                       <span className="text-2xl font-black leading-none">{day}</span>
                       <span className="text-[9px] opacity-80">{year}</span>

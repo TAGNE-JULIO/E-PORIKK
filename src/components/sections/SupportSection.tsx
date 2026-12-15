@@ -139,7 +139,7 @@ export function SupportSection() {
   return (
     <section className="w-[95%] mx-auto py-10 sm:py-16">
       {/* ─── Hero Banner ─── */}
-      <div className="relative w-full overflow-hidden rounded-3xl bg-gradient-to-br from-ndop-indigo-deep via-ndop-indigo to-gi-deep min-h-[480px] shadow-2xl">
+      <div className="relative w-full overflow-hidden rounded-3xl bg-ndop-indigo-deep dark:bg-[#0a1d14] min-h-[480px] shadow-2xl">
         <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-gi/15 blur-3xl" />
         <div className="absolute -bottom-16 -right-16 w-80 h-80 rounded-full bg-orange/15 blur-3xl" />
 

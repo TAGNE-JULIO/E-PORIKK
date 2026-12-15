@@ -312,7 +312,7 @@ export default function MemberDashboardPage() {
   return (
     <div className="min-h-screen bg-paper text-ink pb-24">
       {/* ─── BANDEAU INSTITUTIONNEL SUPÉRIEUR ─── */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#072a17] via-[#0b4a28] to-[#052011] text-white shadow-xl">
+      <section className="relative overflow-hidden bg-[#0b4a28] dark:bg-[#0d351e] text-white shadow-xl">
         {/* Filigrane géométrique Ndop */}
         <div
           className="pointer-events-none absolute inset-0 opacity-15"
@@ -776,7 +776,7 @@ export default function MemberDashboardPage() {
               </p>
 
               {/* Simulation Badge Carte Format ISO ID-1 */}
-              <div className="relative mx-auto w-full max-w-md rounded-3xl bg-gradient-to-br from-[#062414] via-[#0b4a28] to-[#041a0e] text-white p-6 sm:p-7 shadow-2xl border-2 border-gi/50 overflow-hidden text-left">
+              <div className="relative mx-auto w-full max-w-md rounded-3xl bg-[#0b4a28] dark:bg-[#0d351e] text-white p-6 sm:p-7 shadow-2xl border-2 border-gi/50 overflow-hidden text-left">
                 {/* Filigrane armoirie / logo */}
                 <div className="absolute -right-12 -bottom-12 opacity-12 pointer-events-none w-56 h-56">
                   <BrandLogo variant="header" className="w-full h-full" />

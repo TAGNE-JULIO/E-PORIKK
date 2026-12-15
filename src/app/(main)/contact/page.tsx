@@ -42,7 +42,7 @@ export default function ContactPage() {
   return (
     <div className="w-full">
       {/* ─── Hero Section ─── */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-paper-2 via-paper to-paper py-14 sm:py-20 border-b border-ink/8">
+      <section className="relative overflow-hidden bg-paper-2 py-14 sm:py-20 border-b border-ink/8">
         <div className="mx-auto w-[95%] text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-5 rounded-full text-xs font-semibold bg-gi/10 text-gi-deep dark:text-gi border border-gi/20">
             Écoute · Partenariats · Permanences

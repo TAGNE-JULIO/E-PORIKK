@@ -46,12 +46,25 @@ function memberLinkedin(member: Record<string, unknown>) {
   return typeof member.linkedin === "string" ? member.linkedin : undefined;
 }
 
+type LeadershipMemberCard = {
+  shortName: string;
+  name: string;
+  role: string;
+  roleBadge: string;
+  image?: string;
+  bio: string;
+  credential: string;
+  linkedin: string;
+  eventDate?: string;
+  whatsapp?: string;
+};
+
 export function TopManagementSection() {
   const { t } = useLocale();
   const lm = t.about.leadership;
   const publishedMembers = usePublishedPublications("board");
-  const members = [
-    ...publishedMembers.map((publishedMember) => ({
+  const members: LeadershipMemberCard[] = [
+    ...publishedMembers.map((publishedMember): LeadershipMemberCard => ({
       shortName: publishedMember.title.split(/\s+/)[0] ?? publishedMember.title,
       name: publishedMember.title,
       role: publishedMember.role,
@@ -87,10 +100,10 @@ export function TopManagementSection() {
     >
       <div className="mx-auto w-[95%] px-2 sm:px-4 lg:px-6">
         <header className="mx-auto mb-14 w-full max-w-5xl text-center lg:mb-16">
-          <SectionEyebrow className="justify-center">{t.brand}</SectionEyebrow>
+          <SectionEyebrow className="justify-center">{lm.sectionLabel}</SectionEyebrow>
           <h2
             id="top-management-title"
-            className="font-display text-[clamp(1.85rem,4.5vw,2.75rem)] leading-[1.05] tracking-[-0.025em] text-gi-deep dark:text-gi"
+            className="font-display text-[clamp(1.85rem,4.5vw,2.75rem)] leading-[1.05] text-gi-deep dark:text-gi"
           >
             {lm.title}
           </h2>
@@ -100,7 +113,7 @@ export function TopManagementSection() {
         <div className="relative min-h-[480px] lg:min-h-[550px]">
           <div className="grid items-center gap-12 lg:grid-cols-[420px_1fr] lg:gap-16">
             <div className="relative mx-auto w-full max-w-[420px] lg:mx-0">
-              <div className="card-panel relative aspect-[4/5] overflow-hidden">
+              <div className="card-panel relative aspect-[4/5] overflow-hidden border border-ink/10 dark:border-white/10 shadow-[0_20px_45px_-32px_rgba(0,0,0,0.55)]">
                 {member.image ? (
                   <Image
                     key={member.image}
@@ -131,11 +144,13 @@ export function TopManagementSection() {
             <div id="tm-panel" role="tabpanel" aria-labelledby={`tm-tab-${active}`} className="flex flex-col">
               <div key={member.name} className="motion-safe:animate-[fadeIn_0.4s_ease-out]">
                 <div className="mb-6 h-0.5 w-16 bg-orange" aria-hidden />
-                <h3 className="font-display text-3xl font-bold leading-[1.1] tracking-[-0.02em] text-ink sm:text-4xl md:text-5xl">
+                <h3 className="font-display text-3xl font-bold leading-[1.1] text-ink sm:text-4xl md:text-5xl">
                   {given}{" "}
-                  {family ? <span className="font-normal italic text-gi">{family}</span> : null}
+                  {family ? <span className="font-normal text-gi">{family}</span> : null}
                 </h3>
-                <p className="mt-4 text-base font-medium text-ink-soft sm:text-lg">{member.role}</p>
+                <p className="mt-4 inline-flex rounded-md border border-gi/20 bg-gi/8 px-3 py-1.5 text-sm font-bold uppercase text-gi-deep dark:text-gi">
+                  {member.role}
+                </p>
                 {"eventDate" in member && member.eventDate ? (
                   <p className="mt-2 text-sm text-ink-soft">Date : {formatCalendarDate(member.eventDate)}</p>
                 ) : null}
@@ -146,7 +161,7 @@ export function TopManagementSection() {
                 </div>
 
                 {credential ? (
-                  <div className="inline-flex items-center gap-3 rounded-xl border border-ink/10 dark:border-white/10 bg-paper dark:bg-paper-3 px-5 py-3">
+                  <div className="inline-flex items-center gap-3 rounded-lg border border-ink/10 dark:border-white/10 bg-paper dark:bg-paper-3 px-5 py-3">
                     <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gi-deep text-white">
                       <AwardIcon className="h-4 w-4" />
                     </div>
@@ -185,7 +200,7 @@ export function TopManagementSection() {
                   }`}
                 >
                   <div
-                    className={`mb-2 h-16 w-16 overflow-hidden rounded-xl border-2 transition-colors ${
+                    className={`mb-2 h-16 w-16 overflow-hidden rounded-lg border-2 transition-colors ${
                       selected ? "border-orange" : "border-ink/15"
                     }`}
                   >

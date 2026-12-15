@@ -20,7 +20,7 @@ const galleryNotes = [
 
 export function GallerySection() {
   const { t } = useLocale();
-  const all = [...t.gallery.activities, ...t.gallery.team];
+  const all: Array<{ label: string; image?: string; note?: string }> = [...t.gallery.activities, ...t.gallery.team];
   const [etat, setEtat] = useState<"attente" | "trace">("attente");
 
   useEffect(() => {

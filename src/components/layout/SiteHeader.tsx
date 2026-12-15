@@ -101,9 +101,9 @@ export function SiteHeader() {
               <span className="font-serif text-xl font-black leading-none tracking-tight text-gi-deep dark:text-gi transition-colors group-hover:text-gi sm:text-2xl md:text-3xl">
                 E-PORIKK
               </span>
-              <span className="mt-0.5 hidden text-[10px] font-semibold uppercase tracking-wider text-ink-soft/80 sm:block">
-                Polytechniciens du Koung-Khi
-              </span>
+              {/* <span className="mt-0.5 hidden text-[10px] font-semibold uppercase tracking-wider text-ink-soft/80 sm:block">
+                Polytechniciens Originaires du Koung-Khi
+              </span> */}
             </div>
             <span className="sr-only">
               {t.brand} — {t.brandFull}

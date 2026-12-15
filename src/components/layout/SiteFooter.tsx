@@ -11,6 +11,41 @@ import { useLocale } from "@/context/LocaleContext";
 /** Logos officiels des partenaires */
 const partnerLogos = [
   {
+    name: "Union européenne",
+    title: "Union européenne",
+    src: "/partners/EU-logo.png",
+    width: 220,
+    height: 70,
+  },
+  {
+    name: "SCE",
+    title: "Société Camerounaise d'Équipement",
+    src: "/partners/SCE-logo.jpg",
+    width: 220,
+    height: 70,
+  },
+  {
+    name: "SABC",
+    title: "Société Anonyme des Brasseries du Cameroun",
+    src: "/partners/SABC-logo.jpg",
+    width: 220,
+    height: 70,
+  },
+  {
+    name: "AFG Bank",
+    title: "Atlantic Financial Group",
+    src: "/partners/AFG-Bank-logo.png",
+    width: 220,
+    height: 70,
+  },
+  {
+    name: "Afriland First Bank",
+    title: "Afriland First Bank",
+    src: "/partners/Afrilan-first-bank.jpg",
+    width: 220,
+    height: 70,
+  },
+  {
     name: "ENSPY",
     title: "École Nationale Supérieure Polytechnique de Yaoundé",
     src: "/partners/logo-enspy.png",
@@ -33,7 +68,7 @@ const socialLinks = [
   },
   {
     name: "Facebook",
-    href: "https://facebook.com/eporikk",
+    href: "https://facebook.com/share/1FUaL5rcN3/",
     icon: (
       <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
@@ -62,13 +97,13 @@ export function SiteFooter() {
               <div className="card-panel p-6 sm:p-7">
                 <BrandLogo variant="footer" />
                 <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-                  Association des Étudiants Polytechniciens Originaires du Koung-Khi.
-                  Excellence académique, solidarité et développement depuis 2015.
+                  Association des Étudiants Polytechniciens Originaires du Koung-Khi —
+                  Excellence, Solidarité, Intégrité au service de nos cinq groupements.
                 </p>
                 <ul className="mt-5 space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <IconPin className="mt-0.5 h-4 w-4 shrink-0 text-gi-deep dark:text-gi" aria-hidden />
-                    <span className="font-medium">ENSPY · B.P. 8390 Yaoundé, Cameroun</span>
+                    <span className="font-medium">Siège administratif · ENSPY · B.P. 8390, Yaoundé, Cameroun</span>
                   </li>
                   <li className="flex items-center gap-3">
                     <IconMail className="h-4 w-4 shrink-0 text-gi-deep dark:text-gi" aria-hidden />
@@ -78,14 +113,14 @@ export function SiteFooter() {
                   </li>
                   <li className="flex items-center gap-3">
                     <IconGlobe className="h-4 w-4 shrink-0 text-gi-deep dark:text-gi" aria-hidden />
-                    <span className="text-ink-soft">{t.brandFull}</span>
+                    <span className="text-ink-soft">Association  des étudiants polytechniciens du Koung-Khi</span>
                   </li>
                 </ul>
 
                 {/* Réseaux institutionnels */}
                 <div className="mt-6 flex items-center gap-3 border-t border-ink/8 dark:border-white/10 pt-5">
                   <span className="text-xs font-semibold uppercase tracking-wider text-ink-soft">
-                    Réseaux
+                    Suivez-nous
                   </span>
                   {socialLinks.map((s) => (
                     <a
@@ -107,22 +142,22 @@ export function SiteFooter() {
             <div className="flex flex-col justify-center lg:pl-8">
               <div className="mb-5">
                 <span className="font-display text-xs font-bold uppercase tracking-wider text-gi-deep dark:text-gi block mb-1">
-                  Relations Institutionnelles
+                  Partenariats institutionnels
                 </span>
                 <h3 className="font-display text-2xl font-bold text-ink">
                   {t.footer.partners}
                 </h3>
                 <p className="text-sm text-ink-soft mt-1 max-w-xl">
-                  Organisations académiques et techniques qui soutiennent nos initiatives, ateliers et bourses d'excellence.
+                  Entreprises, institutions et organismes qui partagent notre vision et nous accompagnent dans notre mission.
                 </p>
               </div>
 
               {/* Grille de vrais logos partenaires */}
-              <div className="flex flex-wrap items-center gap-5 sm:gap-8 mt-2">
+              <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
                 {partnerLogos.map((partner) => (
                   <div
                     key={partner.name}
-                    className="card-panel group relative flex items-center justify-center rounded-2xl bg-white/95 dark:bg-paper-2 p-5 sm:p-6 border border-ink/10 dark:border-white/10 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
+                    className="card-panel group relative flex aspect-[2.2/1] items-center justify-center rounded-lg bg-white/95 dark:bg-paper-2 px-4 py-3 border border-ink/10 dark:border-white/10 shadow-sm transition-all duration-200 hover:border-gi/30 hover:shadow-md"
                     title={partner.title}
                   >
                     <Image
@@ -130,7 +165,7 @@ export function SiteFooter() {
                       alt={partner.name}
                       width={partner.width}
                       height={partner.height}
-                      className="h-14 sm:h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-105 dark:brightness-105"
+                      className="h-12 w-auto max-w-full object-contain transition-transform duration-200 group-hover:scale-[1.03] dark:brightness-105"
                     />
                   </div>
                 ))}
@@ -138,7 +173,10 @@ export function SiteFooter() {
 
               <div className="mt-6 flex items-center gap-2 text-xs text-ink-soft">
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-gi-deep dark:bg-gi" aria-hidden />
-                <span>Vous souhaitez devenir partenaire ? <Link href="/contact" className="link-accent font-semibold">Contactez notre bureau</Link></span>
+                <span>
+                  Vous représentez une entreprise ou une institution ?{" "}
+                  <Link href="/contact" className="link-accent font-semibold">Devener partenaire</Link>
+                </span>
               </div>
             </div>
 
@@ -155,7 +193,7 @@ export function SiteFooter() {
           <div className="relative mx-auto w-[95%] py-6 text-center sm:text-left">
             <p className="text-sm text-white/85 font-medium">{t.footer.copyright}</p>
             <p className="mt-1 text-xs text-white/55">
-              Association des Étudiants Polytechniciens Originaires du Koung-Khi · ENSPY Yaoundé, Cameroun.
+              Association des Étudiants Polytechniciens Originaires du Koung-Khi · ENSPY, Yaoundé, Cameroun
             </p>
           </div>
         </div>

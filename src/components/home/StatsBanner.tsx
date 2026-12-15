@@ -149,8 +149,8 @@ export function StatsBanner() {
         </ul>
 
         {/* Mention sous les stats */}
-        <p className="text-on-dark-muted relative mx-auto mt-8 w-[95%] text-center text-xs opacity-70">
-          Données au 1er janvier 2025 · Association E-PORIKK — ENSPY Yaoundé
+        <p className="text-on-dark-muted relative mx-auto mt-8 w-[95%] text-center text-xs opacity-80">
+          Bilan d&apos;Activités 2026 &amp; Plan d&apos;Action 2026/2027 · Association E-PORIKK — ENSPY Yaoundé
         </p>
       </div>
     </NdopFabricDecor>

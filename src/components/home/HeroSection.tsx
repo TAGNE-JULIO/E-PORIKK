@@ -114,14 +114,14 @@ export function HeroSection() {
           <div className="flex flex-1 flex-col justify-center">
             {/* Badges de confiance */}
             <div className="mb-6 flex flex-wrap gap-2">
-              <TrustBadge
+              {/* {/* <TrustBadge
                 icon={
                   <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                     <path d="M12 2L3 7v7c0 5.1 3.84 9.87 9 11 5.16-1.13 9-5.9 9-11V7L12 2z" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 }
-                label="Association E-PORIKK"
-              />
+                label="Association officielle ENSPY"
+              /> */}
               <TrustBadge
                 icon={
                   <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -129,7 +129,7 @@ export function HeroSection() {
                     <path d="M12 6v6l4 2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 }
-                label="Depuis 2015"
+                label="5 groupements du Koung-Khi"
               />
               <TrustBadge
                 icon={
@@ -139,7 +139,7 @@ export function HeroSection() {
                     <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 }
-                label="Communauté active"
+                label="Plan d'Action 2026/2027"
               />
             </div>
 
@@ -178,9 +178,9 @@ export function HeroSection() {
             {/* Stats inline — compteurs animés */}
             <div className="mt-10 grid grid-cols-3 gap-4 border-t border-ink/8 dark:border-white/10 pt-8">
               {[
-                { target: 120, suffix: "+", label: "Membres actifs" },
-                { target: 8, suffix: " ans", label: "d'existence" },
-                { target: 15, suffix: "+", label: "Projets réalisés" },
+                { target: 5, suffix: "", label: "Groupements représentés" },
+                { target: 4, suffix: "", label: "Chantiers livrés 2026" },
+                { target: 5, suffix: " axes", label: "Plan d'Action 2026/2027" },
               ].map((stat, i) => (
                 <div key={stat.label}>
                   <p className="font-display text-2xl font-black leading-none text-gi-deep dark:text-gi sm:text-3xl">
@@ -220,7 +220,7 @@ export function HeroSection() {
                     Département du
                   </p>
                   <p className="mt-0.5 font-display text-base font-semibold text-white">
-                    Koung‑Khi · ENSPY
+                    Koung‑Khi.
                   </p>
                   <div className="mt-3 flex items-center justify-center gap-3">
                     <span className="h-px flex-1 bg-white/25" />

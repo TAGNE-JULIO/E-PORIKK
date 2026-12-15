@@ -24,12 +24,21 @@ function initials(name: string) {
     .toUpperCase();
 }
 
+type BoardMemberCard = {
+  name: string;
+  role: string;
+  bio: string;
+  image?: string;
+  eventDate?: string;
+  whatsapp?: string;
+};
+
 export function ExecutiveBoardSection() {
   const { t } = useLocale();
   const board = t.executiveBoard;
   const publishedMembers = usePublishedPublications("board");
-  const members = [
-    ...publishedMembers.map((member) => ({
+  const members: BoardMemberCard[] = [
+    ...publishedMembers.map((member): BoardMemberCard => ({
       name: member.title,
       role: member.role,
       bio: member.body || member.summary,
@@ -42,18 +51,18 @@ export function ExecutiveBoardSection() {
   return (
     <section id="bureau" className="section-y border-t border-ink/8 bg-paper" aria-labelledby="executive-board-title">
       <div className="mx-auto w-[95%] px-2 sm:px-4 lg:px-6">
-        <header className="mx-auto w-full max-w-5xl text-center">
+        <header className="mx-auto w-full max-w-3xl text-center">
           <SectionEyebrow className="justify-center">{board.eyebrow}</SectionEyebrow>
           <h2
             id="executive-board-title"
-            className="font-display text-[clamp(1.85rem,4.5vw,2.75rem)] leading-[1.05] tracking-[-0.025em] text-gi-deep dark:text-gi"
+            className="font-display text-[clamp(1.85rem,4.5vw,2.75rem)] leading-[1.05] text-gi-deep dark:text-gi"
           >
             {board.title}
           </h2>
           <p className="prose-lead mt-4">{board.intro}</p>
         </header>
 
-        <ul className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {members.map((member) => {
             const phone =
               "whatsapp" in member && typeof member.whatsapp === "string" && member.whatsapp
@@ -65,8 +74,8 @@ export function ExecutiveBoardSection() {
             );
 
             return (
-              <li key={member.name} className="card-panel flex flex-col overflow-hidden p-0">
-                <div className="relative aspect-[5/4] bg-kraft">
+              <li key={member.name} className="card-panel flex flex-col overflow-hidden rounded-lg border border-ink/10 p-0 dark:border-white/10">
+                <div className="relative aspect-[4/3] bg-kraft">
                   {member.image ? (
                     <Image
                       src={member.image}
@@ -83,10 +92,10 @@ export function ExecutiveBoardSection() {
                   )}
                 </div>
                 <div className="flex flex-1 flex-col p-5 md:p-6">
-                  <p className="font-display text-[0.65rem] font-bold tracking-[0.16em] text-orange uppercase">
+                  <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-gi-deep dark:text-gi">
                     {member.role}
                   </p>
-                  <h3 className="font-display mt-1 text-lg leading-snug text-ink md:text-xl">{member.name}</h3>
+                  <h3 className="font-display mt-2 text-lg leading-snug text-ink md:text-xl">{member.name}</h3>
                   <p className="prose-lead mt-3 flex-1 text-sm">{member.bio}</p>
                   {"eventDate" in member && member.eventDate ? (
                     <p className="admin-muted mt-3 text-xs">Date : {formatCalendarDate(member.eventDate)}</p>
@@ -95,9 +104,9 @@ export function ExecutiveBoardSection() {
                     href={waLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gi"
+                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-md border border-gi/30 bg-gi/8 px-4 py-2.5 text-sm font-semibold text-gi-deep transition-colors hover:bg-gi/15 dark:text-gi focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gi"
                   >
-                    <WhatsAppIcon className="h-5 w-5" />
+                    <WhatsAppIcon className="h-4 w-4" />
                     {board.whatsappCta}
                   </a>
                 </div>
