@@ -188,7 +188,7 @@ export const fr = {
         id: "accueil-1a-et-sport-2026-2027",
         title: "Accueil des 1ères Années, Activités Sportives & Conférence Entrepreneurs (Axes 1 & 4)",
         description:
-          "Intégration des nouveaux admis le 22 novembre 2026 à NK Hotel la Résidence, tournois sportifs inter-associations à l'ENSPY (janv.–mai 2027) et Conférence des jeunes entrepreneurs du Koung-Khi.",
+          "Intégration des nouveaux admis le 06 decembre  2026 au MACBY, tournois sportifs inter-associations à l'ENSPY (janv.–mai 2027) et Conférence des jeunes entrepreneurs du Koung-Khi.",
         tags: ["Plan 2026/2027", "Cohésion", "Entrepreneuriat"],
       },
     ],
@@ -499,41 +499,52 @@ export const fr = {
         {
           shortName: "Céleste Bryan",
           name: "DJOMO NOUAYOU Céleste Bryan",
-          role: "Président (Mandat 2026)",
+          role: "Président (Mandat 2026-2027)",
           roleBadge: "PRÉS.",
 
-          bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY). Il conduit le mandat fondateur 2026, le pilotage des chantiers auprès des élites et parrains, ainsi que la transformation digitale de l'association.",
+          bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY). Il conduit le mandat  2026-2027, le pilotage des chantiers auprès des élites et parrains, ainsi que la transformation digitale de l'association.",
           credential: "Génie Informatique 4A ENSPY · Président E-PORIKK 2026",
           linkedin: "",
         },
         {
-          shortName: "Aline",
-          name: "Aline Fongang",
-          role: "Secrétaire générale",
-          roleBadge: "S.G.",
-
-          bio: "Assure la coordination des instances, la fluidité des échanges internes et la rigueur documentaire qui soutient le fonctionnement de l'association.",
-          credential: "Secrétaire générale · Gouvernance & coordination",
-          linkedin: "",
-        },
-        {
-          shortName: "Loïc",
-          name: "Loïc Tchoumi",
-          role: "Trésorier",
-          roleBadge: "TRÉS.",
+          shortName: "KEVIN",
+          name: "DJOMO KEVIN",
+          role: "Vice-President 1",
+          roleBadge: "V.PRES 1.",
 
           bio: "Veille à la transparence financière et à l'optimisation des ressources au profit des bourses, des événements et des projets structurants.",
           credential: "Trésorier · Transparence & ressources",
           linkedin: "",
         },
         {
-          shortName: "Yannick",
-          name: "Yannick Mballa",
-          role: "Chef cellule formation",
-          roleBadge: "FORM.",
+          shortName: "JOYCE",
+          name: "MEWA NGNOCHE JOYCE",
+          role: "Vice-President 1",
+          roleBadge: "V.PRES 2.",
 
-          bio: "Conçoit et déploie les parcours de montée en compétences pour accompagner étudiants et jeunes diplômés vers l'excellence.",
-          credential: "Cellule formation · Parcours & montée en compétences",
+          bio: "Veille à la transparence financière et à l'optimisation des ressources au profit des bourses, des événements et des projets structurants.",
+          credential: "Trésorier · Transparence & ressources",
+          linkedin: "",
+        },
+        {
+          shortName: "DILAN",
+          name: "KEMGNE FOTSO CLAUDE DILAN",
+          role: "Secrétaire générale",
+          roleBadge: "S.G.",
+
+          bio: "Assure la coordination des instances, la fluidité des échanges internes et la rigueur documentaire qui soutient le fonctionnement de l'association.",
+          credential: "Génie Informatique 4A ENSPY · Secrétaire générale  E-PORIKK 2026-2027",
+          linkedin: "",
+        },
+        
+        {
+          shortName: "JENIFFER",
+          name: "KOUONTCHOU NIEM JNIFFER",
+          role: "Tresoriere",
+          roleBadge: "TRES.",
+
+          bio: "Veille à la transparence financière et à l'optimisation des ressources de L'EPORIKK ",
+          credential: "Génie Civil 4A ENSPY · Tresoriere  E-PORIKK 2026-2027",
           linkedin: "",
         },
         {
@@ -547,13 +558,13 @@ export const fr = {
           linkedin: "",
         },
         {
-          shortName: "Nadège",
-          name: "Nadège Foko",
-          role: "Chef relations extérieures",
-          roleBadge: "R.EXT.",
+          shortName: "FREEDY-JULIO ",
+          name: "TAGNE TEGUEO KUATE FREEDY-JULIO",
+          role: "Censeur",
+          roleBadge: "C.S",
 
-          bio: "Développe les partenariats institutionnels et mobilise les réseaux, y compris la diaspora, autour des objectifs d'E-PORIKK.",
-          credential: "Relations extérieures · Partenariats & diaspora",
+          bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY).  Veille au respect des statuts , du reglement interieur et des principes ethiques de l'EPORIKK. Assure le suivi de la discipline,  previent  les derives organisationnelles et contribue a la transparence, a la cohesion et au bon fontionnement des instances dirigeantes.",
+          credential: "Génie Informatique 4A ENSPY · Censeur E-PORIKK 2026",
           linkedin: "",
         },
       ],
@@ -562,7 +573,7 @@ export const fr = {
   goodies: {
     title: "Les goodies du club",
     intro:
-      "Le t-shirt qu'on porte aux hackathons, le mug des nuits de code, les stickers qui finissent sur tous les laptops de l'école. Fabriqués par le club, pour le club — et ce qu'ils rapportent finance les activités.",
+      "Le t-shirt qu'on porte aux lors de nos conferences , les stickers qui finissent sur tous les laptops de l'école. Fabriqués par le club, pour le club — et ce qu'ils rapportent finance les activités.",
     badge: "Sur commande · paiement Mobile Money · retrait au local",
     process:
       "Tout se fait sur commande : on lance l'impression quand le lot est complet, et tu reçois un message dès que la tienne t'attend au local.",

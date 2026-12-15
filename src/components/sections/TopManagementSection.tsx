@@ -68,7 +68,11 @@ export function TopManagementSection() {
       shortName: publishedMember.title.split(/\s+/)[0] ?? publishedMember.title,
       name: publishedMember.title,
       role: publishedMember.role,
-      roleBadge: "",
+      roleBadge: /parrain/i.test(publishedMember.role)
+        ? "PARRAIN"
+        : /président|president/i.test(publishedMember.role)
+          ? "PRÉS."
+          : "",
       image: publishedMember.imageUrl || undefined,
       bio: publishedMember.body || publishedMember.summary,
       credential: `Profil E-PORIKK · ${publishedMember.role}`,
@@ -76,8 +80,22 @@ export function TopManagementSection() {
       eventDate: publishedMember.eventDate,
     })),
     ...lm.members,
-  ];
-  const [active, setActive] = useState(0);
+  ].sort((a, b) => {
+    const priority = (member: LeadershipMemberCard) => {
+      const text = `${member.role} ${member.name}`;
+      if (/parrain/i.test(text)) return 0;
+      if (/président|president/i.test(text)) return 1;
+      return 2;
+    };
+    return priority(a) - priority(b);
+  });
+  const [active, setActive] = useState(() => {
+    const sponsorIndex = members.findIndex((member) => /parrain/i.test(member.role));
+    if (sponsorIndex >= 0) return sponsorIndex;
+
+    const presidentIndex = members.findIndex((member) => /président|president/i.test(`${member.role} ${member.name}`));
+    return presidentIndex >= 0 ? presidentIndex : 0;
+  });
   const member = members[active] ?? members[0];
 
   const onSelect = useCallback((index: number) => {

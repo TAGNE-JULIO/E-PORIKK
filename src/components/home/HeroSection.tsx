@@ -1,10 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { SiteContainer } from "@/components/layout/SiteContainer";
 import { NdopFabricDecor } from "@/components/ui/NdopFabricDecor";
 import { useLocale } from "@/context/LocaleContext";
+import { usePublishedPublications } from "@/hooks/usePublishedPublications";
 import { useEffect, useRef, useState } from "react";
 
 /** Compteur animé vers la valeur cible */
@@ -81,6 +83,8 @@ function TrustBadge({
 
 export function HeroSection() {
   const { t } = useLocale();
+  const publishedMembers = usePublishedPublications("board");
+  const sponsor = publishedMembers.find((member) => /parrain/i.test(member.role));
 
   return (
     <section
@@ -205,11 +209,28 @@ export function HeroSection() {
               priority
               className="ndop-fabric-frame min-h-[18rem] lg:min-h-[22rem]"
             >
-              <div className="flex h-full min-h-[18rem] flex-col items-center justify-center gap-6 p-8 md:p-10 lg:min-h-[22rem]">
-                <div className="readable-panel rounded-sm px-8 py-6 shadow-xl">
+              <div className="flex h-full min-h-[18rem] flex-col items-center justify-center gap-4 p-5 sm:p-7 md:p-8 lg:min-h-[22rem]">
+                <article className="group relative h-[260px] w-full overflow-hidden rounded-lg border border-white/45 bg-[#071a10] shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] sm:h-[300px] md:h-[350px] lg:h-[380px]">
+                  <Image
+                    src={sponsor?.imageUrl || "/parrain.jpg"}
+                    alt={sponsor?.title || "Parrain E-PORIKK"}
+                    fill
+                    unoptimized
+                    priority
+                    sizes="(max-width: 768px) 100vw, 540px"
+                    className="object-contain object-center transition-transform duration-700 group-hover:scale-[1.015]"
+                  />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#071a10] to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-4 text-center text-white md:p-5">
+                    {/* <p className="mb-1 text-[10px] font-black uppercase tracking-[0.24em] text-[#f6bd52]">Parrain</p> */}
+                    <p className="font-display text-lg font-bold leading-tight md:text-2xl">{sponsor?.title || "Parrain E-PORIKK"}</p>
+                  </div>
+                </article>
+
+                <div className="readable-panel flex h-[74px] w-full items-center justify-center rounded-sm px-5 py-2 shadow-xl md:h-[86px]">
                   <BrandLogo
                     variant="header"
-                    className="mx-auto !h-[96px] sm:!h-[112px]"
+                    className="mx-auto !h-[54px] sm:!h-[58px] md:!h-[68px]"
                     priority
                   />
                 </div>
