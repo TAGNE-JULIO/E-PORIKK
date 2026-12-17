@@ -412,7 +412,7 @@ export const fr = {
           bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY). Il conduit le mandat  2026-2027, le pilotage des chantiers auprès des élites et parrains, ainsi que la transformation digitale de l'association.",
           credential: "Génie Informatique 4A ENSPY · Président E-PORIKK 2026",
           image: "/portraits/image-president.png",
-          whatsapp: "+237 692894245",
+          whatsapp: "+237 692894252",
           linkedin: "https://www.linkedin.com/in/bryan-djomo-nouayou-2998aa3a9?utm_source=share_via&utm_content=profile&utm_medium=member_android",
         },
         {
