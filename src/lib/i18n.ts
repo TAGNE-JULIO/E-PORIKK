@@ -201,99 +201,6 @@ export const fr = {
     whatsappCta: "Contacter le membre",
     defaultWhatsApp: "237600000000",
     whatsappMessage: "Bonjour {name}, je souhaite échanger avec le bureau E-PORIKK au sujet de : ",
-    members: [
-      {
-        name: "DJOMO NOUAYOU Céleste Bryan",
-        role: "Président (Mandat 2026)",
-        bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY). Pilote le mandat fondateur 2026, la transformation digitale et le Plan d'Action 2026/2027.",
-      },
-      {
-        name: "Aline Fongang",
-        role: "Secrétaire générale",
-        bio: "Coordination des instances et rigueur organisationnelle.",
-
-      },
-      {
-        name: "Loïc Tchoumi",
-        role: "Trésorier",
-        bio: "Transparence financière et gestion des ressources.",
-
-      },
-      {
-        name: "Yannick Mballa",
-        role: "Chef cellule formation",
-        bio: "Parcours de montée en compétences et accompagnement des membres.",
-
-      },
-      {
-        name: "Kevin Nlend",
-        role: "Chef cellule projet",
-        bio: "Déploiement des projets phares et impact sur le terrain.",
-
-      },
-      {
-        name: "Mireille Kamga",
-        role: "Chef cellule communication",
-        bio: "Image, visibilité et mobilisation autour d'E-PORIKK.",
-
-      },
-      {
-        name: "Nadège Foko",
-        role: "Chef relations extérieures",
-        bio: "Partenariats institutionnels et lien avec la diaspora.",
-
-      },
-      {
-        name: "Estelle Kotto",
-        role: "Chef cellule logistique",
-        bio: "Organisation matérielle des événements et activités.",
-
-      },
-      {
-        name: "Cédric Mbarga",
-        role: "Secrétaire général adjoint 1",
-        bio: "Appui à la coordination et au suivi des décisions.",
-
-      },
-      {
-        name: "Aïcha Ekotto",
-        role: "Secrétaire générale adjoint 2",
-        bio: "Support administratif et fluidité des échanges.",
-      },
-      {
-        name: "Marius Njoya",
-        role: "Trésorier adjoint",
-        bio: "Contrôle et suivi des opérations financières.",
-      },
-      {
-        name: "Benoît Kamga",
-        role: "Adjoint formation",
-        bio: "Co-animation des parcours d'accompagnement des membres.",
-
-      },
-      {
-        name: "Inès Nanga",
-        role: "Adjoint projet",
-        bio: "Co-pilotage des initiatives à impact.",
-      },
-      {
-        name: "Grace Mvondo",
-        role: "Adjointe communication",
-        bio: "Production de contenus et animation des canaux.",
-      },
-      {
-        name: "Pauline Talla",
-        role: "Adjointe relations extérieures",
-        bio: "Relais partenariats et mobilisation externe.",
-      },
-
-      {
-        name: "Sarah Tchinda",
-        role: "Conseillère spéciale",
-        bio: "Conseil stratégique et appui à la direction.",
-
-      },
-    ],
   },
   projects: {
     eyebrow: "Impact & territoire",
@@ -504,7 +411,9 @@ export const fr = {
 
           bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY). Il conduit le mandat  2026-2027, le pilotage des chantiers auprès des élites et parrains, ainsi que la transformation digitale de l'association.",
           credential: "Génie Informatique 4A ENSPY · Président E-PORIKK 2026",
-          linkedin: "",
+          image: "/portraits/image-president.png",
+          whatsapp: "+237 692894245",
+          linkedin: "https://www.linkedin.com/in/bryan-djomo-nouayou-2998aa3a9?utm_source=share_via&utm_content=profile&utm_medium=member_android",
         },
         {
           shortName: "KEVIN",
@@ -514,6 +423,7 @@ export const fr = {
 
           bio: "Veille à la transparence financière et à l'optimisation des ressources au profit des bourses, des événements et des projets structurants.",
           credential: "Trésorier · Transparence & ressources",
+          whatsapp: "+237 680048832",
           linkedin: "",
         },
         {
@@ -524,6 +434,7 @@ export const fr = {
 
           bio: "Veille à la transparence financière et à l'optimisation des ressources au profit des bourses, des événements et des projets structurants.",
           credential: "Trésorier · Transparence & ressources",
+          whatsapp: "+237 690038953",
           linkedin: "",
         },
         {
@@ -534,6 +445,7 @@ export const fr = {
 
           bio: "Assure la coordination des instances, la fluidité des échanges internes et la rigueur documentaire qui soutient le fonctionnement de l'association.",
           credential: "Génie Informatique 4A ENSPY · Secrétaire générale  E-PORIKK 2026-2027",
+          whatsapp: "+237 691262521",
           linkedin: "",
         },
         
@@ -545,6 +457,7 @@ export const fr = {
 
           bio: "Veille à la transparence financière et à l'optimisation des ressources de L'EPORIKK ",
           credential: "Génie Civil 4A ENSPY · Tresoriere  E-PORIKK 2026-2027",
+          whatsapp: "+237 641140190",
           linkedin: "",
         },
         {
@@ -565,7 +478,9 @@ export const fr = {
 
           bio: "Élève-Ingénieur en Génie Informatique (4ème année, ENSPY).  Veille au respect des statuts , du reglement interieur et des principes ethiques de l'EPORIKK. Assure le suivi de la discipline,  previent  les derives organisationnelles et contribue a la transparence, a la cohesion et au bon fontionnement des instances dirigeantes.",
           credential: "Génie Informatique 4A ENSPY · Censeur E-PORIKK 2026",
-          linkedin: "",
+          image: "/portraits/image-censeur.png",
+          whatsapp: "+237 651581242",
+          linkedin: "https://www.linkedin.com/in/freedy-julio-tagne-tegueo-kuate-3a4343300?utm_source=share_via&utm_content=profile&utm_medium=member_android",
         },
       ],
     },

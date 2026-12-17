@@ -1,11 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import { useCallback, useState } from "react";
+import { useState } from "react";
 import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { LeaderSocialLinks } from "@/components/ui/LeaderSocialLinks";
 import { useLocale } from "@/context/LocaleContext";
-import { usePublishedPublications } from "@/hooks/usePublishedPublications";
 import { formatCalendarDate } from "@/lib/date-format";
 
 function splitName(full: string) {
@@ -62,25 +61,7 @@ type LeadershipMemberCard = {
 export function TopManagementSection() {
   const { t } = useLocale();
   const lm = t.about.leadership;
-  const publishedMembers = usePublishedPublications("board");
-  const members: LeadershipMemberCard[] = [
-    ...publishedMembers.map((publishedMember): LeadershipMemberCard => ({
-      shortName: publishedMember.title.split(/\s+/)[0] ?? publishedMember.title,
-      name: publishedMember.title,
-      role: publishedMember.role,
-      roleBadge: /parrain/i.test(publishedMember.role)
-        ? "PARRAIN"
-        : /président|president/i.test(publishedMember.role)
-          ? "PRÉS."
-          : "",
-      image: publishedMember.imageUrl || undefined,
-      bio: publishedMember.body || publishedMember.summary,
-      credential: `Profil E-PORIKK · ${publishedMember.role}`,
-      linkedin: "",
-      eventDate: publishedMember.eventDate,
-    })),
-    ...lm.members,
-  ].sort((a, b) => {
+  const members: LeadershipMemberCard[] = [...lm.members].sort((a, b) => {
     const priority = (member: LeadershipMemberCard) => {
       const text = `${member.role} ${member.name}`;
       if (/parrain/i.test(text)) return 0;
@@ -89,18 +70,23 @@ export function TopManagementSection() {
     };
     return priority(a) - priority(b);
   });
-  const [active, setActive] = useState(() => {
+  const preferredIndex = (() => {
     const sponsorIndex = members.findIndex((member) => /parrain/i.test(member.role));
     if (sponsorIndex >= 0) return sponsorIndex;
 
     const presidentIndex = members.findIndex((member) => /président|president/i.test(`${member.role} ${member.name}`));
     return presidentIndex >= 0 ? presidentIndex : 0;
-  });
+  })();
+  const [activeName, setActiveName] = useState<string | null>(null);
+  const selectedIndex = activeName
+    ? members.findIndex((member) => member.name === activeName)
+    : preferredIndex;
+  const active = selectedIndex >= 0 ? selectedIndex : preferredIndex;
   const member = members[active] ?? members[0];
 
-  const onSelect = useCallback((index: number) => {
-    setActive(index);
-  }, []);
+  const onSelect = (index: number) => {
+    setActiveName(members[index]?.name ?? null);
+  };
 
   if (!member) return null;
 

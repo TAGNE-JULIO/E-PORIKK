@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { useLocale } from "@/context/LocaleContext";
-import { usePublishedPublications } from "@/hooks/usePublishedPublications";
 import { formatCalendarDate } from "@/lib/date-format";
 import { whatsAppUrl } from "@/lib/whatsapp";
 
@@ -36,16 +35,70 @@ type BoardMemberCard = {
 export function ExecutiveBoardSection() {
   const { t } = useLocale();
   const board = t.executiveBoard;
-  const publishedMembers = usePublishedPublications("board");
   const members: BoardMemberCard[] = [
-    ...publishedMembers.map((member): BoardMemberCard => ({
-      name: member.title,
-      role: member.role,
-      bio: member.body || member.summary,
-      image: member.imageUrl || undefined,
-      eventDate: member.eventDate,
-    })),
-    ...board.members,
+    {
+      name: "DJOMO NOUAYOU CELESTE BRYAN",
+      role: "Président",
+      bio: "Dirige le bureau exécutif et représente l'association.",
+      image: "/portraits/image-president.png",
+      whatsapp: "+237 692894245",
+    },
+    {
+      name: "DJOMO KEVIN",
+      role: "Vice-Président 1",
+      bio: "Appuie le président dans le pilotage des activités du bureau.",
+      whatsapp: "+237 680048832",
+    },
+    {
+      name: "MEWA NGNOCHE JOYCE",
+      role: "Vice-Président 2",
+      bio: "Appuie la coordination et le suivi des activités du bureau.",
+      whatsapp: "+237 690038953",
+    },
+    {
+      name: "KEMGNE FOTSO CLAUDE DILAN",
+      role: "Secrétaire Général",
+      bio: "Assure le suivi administratif et la coordination des instances.",
+      whatsapp: "+237 691262521",
+    },
+    {
+      name: "SIEGO GUIFO MEGANE ANDREA",
+      role: "Secrétaire générale adjointe",
+      bio: "Appuie le secrétariat général dans le suivi des activités et des documents.",
+    },
+    {
+      name: "KOUONTCHOU NEIM JENIFFER",
+      role: "Trésorière",
+      bio: "Contribue au suivi et à la transparence de la gestion financière.",
+      whatsapp: "+237 641140190",
+    },
+    {
+      name: "TALLA WAFO PAUL BALISSE",
+      role: "Commissaire aux comptes 1",
+      bio: "Participe au contrôle des comptes et à la transparence financière.",
+    },
+    {
+      name: "MONDJO MONDJO IRVIN FLORAN",
+      role: "Commissaire aux comptes 2",
+      bio: "Participe au contrôle des comptes et à la transparence financière.",
+    },
+    {
+      name: "TAGNE TEGUEO KUATE FREEDY-JULIO",
+      role: "Censeur 1",
+      bio: "Veille au respect des statuts, du règlement intérieur et des principes de l'association.",
+      image: "/portraits/image-censeur.png",
+      whatsapp: "+237 651581242",
+    },
+    {
+      name: "TAGNE FOTSO ELIE",
+      role: "Censeur 2",
+      bio: "Contribue au suivi du respect des règles et du bon fonctionnement des instances.",
+    },
+    {
+      name: "MONGWE KOMNANG BILL JOSE",
+      role: "Conseiller",
+      bio: "Apporte conseil et appui au bureau exécutif.",
+    },
   ];
 
   return (

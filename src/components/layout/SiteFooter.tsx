@@ -52,6 +52,20 @@ const partnerLogos = [
     width: 220,
     height: 70,
   },
+  {
+    name: "UfiPay",
+    title: "UfiPay",
+    src: "/partners/ufipay-logo.png",
+    width: 220,
+    height: 70,
+  },
+  {
+    name: "Polypress",
+    title: "Polypress",
+    src: "/partners/poly-press-logo.jpg",
+    width: 220,
+    height: 70,
+  },
 ];
 
 /** Réseaux sociaux institutionnels */
