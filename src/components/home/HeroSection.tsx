@@ -85,6 +85,27 @@ export function HeroSection() {
   const { t } = useLocale();
   const publishedMembers = usePublishedPublications("board");
   const sponsor = publishedMembers.find((member) => /parrain/i.test(member.role));
+  const president = publishedMembers.find((member) => /président|president/i.test(member.role));
+  const portraits = [
+    {
+      src: sponsor?.imageUrl || "/parrain.jpg",
+      name: sponsor?.title || "Parrain E-PORIKK",
+      role: "Parrain",
+    },
+    {
+      src: president?.imageUrl || t.about.leadership.members[0]?.image || "/portraits/image-president.png",
+      name: president?.title || t.about.leadership.members[0]?.name || "Président E-PORIKK",
+      role: "Président",
+    },
+  ];
+  const [portraitIndex, setPortraitIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setPortraitIndex((current) => (current + 1) % portraits.length);
+    }, 5000);
+    return () => window.clearInterval(timer);
+  }, [portraits.length]);
 
   return (
     <section
@@ -211,19 +232,32 @@ export function HeroSection() {
             >
               <div className="flex h-full min-h-[18rem] flex-col items-center justify-center gap-4 p-5 sm:p-7 md:p-8 lg:min-h-[22rem]">
                 <article className="group relative h-[260px] w-full overflow-hidden rounded-lg border border-white/45 bg-[#071a10] shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] sm:h-[300px] md:h-[350px] lg:h-[380px]">
-                  <Image
-                    src={sponsor?.imageUrl || "/parrain.jpg"}
-                    alt={sponsor?.title || "Parrain E-PORIKK"}
-                    fill
-                    unoptimized
-                    priority
-                    sizes="(max-width: 768px) 100vw, 540px"
-                    className="object-contain object-center transition-transform duration-700 group-hover:scale-[1.015]"
-                  />
+                  {portraits.map((portrait, index) => (
+                    <div
+                      key={`${portrait.role}-${portrait.src}`}
+                      className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
+                        portraitIndex === index ? "opacity-100" : "opacity-0"
+                      }`}
+                    >
+                      <Image
+                        src={portrait.src}
+                        alt={`${portrait.role} — ${portrait.name}`}
+                        fill
+                        unoptimized
+                        priority={index === 0}
+                        sizes="(max-width: 768px) 100vw, 540px"
+                        className="object-contain object-center transition-transform duration-700 group-hover:scale-[1.015]"
+                      />
+                    </div>
+                  ))}
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#071a10] to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-4 text-center text-white md:p-5">
-                    {/* <p className="mb-1 text-[10px] font-black uppercase tracking-[0.24em] text-[#f6bd52]">Parrain</p> */}
-                    <p className="font-display text-lg font-bold leading-tight md:text-2xl">{sponsor?.title || "Parrain E-PORIKK"}</p>
+                    <p className="mb-1 text-[10px] font-black uppercase tracking-[0.24em] text-[#f6bd52]">
+                      {portraits[portraitIndex]?.role}
+                    </p>
+                    <p className="font-display text-lg font-bold leading-tight md:text-2xl">
+                      {portraits[portraitIndex]?.name}
+                    </p>
                   </div>
                 </article>
 

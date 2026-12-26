@@ -1,6 +1,7 @@
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { ParallaxRoot } from "@/components/layout/ParallaxRoot";
+import { DonationFollowAd } from "@/components/ui/DonationFollowAd";
 
 export default function MainSiteLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -17,6 +18,7 @@ export default function MainSiteLayout({ children }: { children: React.ReactNode
           {children}
         </main>
         <SiteFooter />
+        <DonationFollowAd />
       </div>
     </ParallaxRoot>
   );
